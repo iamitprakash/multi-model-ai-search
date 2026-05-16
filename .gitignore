@@ -1,0 +1,22 @@
+# Virtual Environment
+backend/venv/
+.env
+
+# Vector DB
+backend/chroma_data/
+
+# Uploads
+backend/uploads/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Mac
+.DS_Store
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.eslintcache
